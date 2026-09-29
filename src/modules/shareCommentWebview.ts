@@ -239,9 +239,6 @@ function getShareCommentWebviewContent(
     webview?: vscode.Webview,
     resourceUris?: ResourceUris
 ): string {
-    // 生成nonce用于CSP
-    const nonce = WebviewUtils.getNonce();
-
     // 构建上下文信息HTML
     let contextHtml = '';
     if (contextInfo) {

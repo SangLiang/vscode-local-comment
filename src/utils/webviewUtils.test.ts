@@ -320,15 +320,12 @@ describe('buildContextHtml', () => {
         expect(html).toContain('context-item');
     });
 
-    it('渲染 fileName / lineNumber', () => {
+    it('fileName / lineNumber 不再由后端渲染（Notion 改版后行号/文件名展示由前端 commentInput.js 接管）', () => {
         const html = buildContextHtml({
             fileName: 'main.ts',
             lineNumber: 5
         });
-        expect(html).toContain('文件:');
-        expect(html).toContain('main.ts');
-        expect(html).toContain('行号:');
-        expect(html).toContain('第 6 行');
+        expect(html).toBe('');
     });
 
     it('selectedText 优先于 contextLines', () => {

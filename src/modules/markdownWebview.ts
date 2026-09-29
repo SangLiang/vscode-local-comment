@@ -668,9 +668,6 @@ function getMarkdownWebviewContent(
     resourceUris?: ResourceUris,
     existingColor?: string
 ): string {
-    // 生成nonce用于CSP
-    const nonce = WebviewUtils.getNonce();
-
     // 构建上下文信息HTML（总是显示，即使没有contextInfo）
     let contextHtml = '';
     contextHtml = '<div class="context-info">';

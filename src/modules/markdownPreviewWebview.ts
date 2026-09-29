@@ -662,8 +662,6 @@ ${mermaidScript}
     }
 
     private getWebviewContent(content: string, fileName: string, resourceUris: ResourceUris): string {
-        const nonce = WebviewUtils.getNonce();
-
         const scriptTags = buildMarkdownScriptTags(resourceUris, {
             includePreviewFind: true,
             includePreviewToc: true,

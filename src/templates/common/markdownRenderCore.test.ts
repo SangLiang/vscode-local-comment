@@ -4,7 +4,7 @@ import path from 'path';
 import vm from 'vm';
 import { createRequire } from 'module';
 
-const require = createRequire(import.meta.url);
+const require = createRequire(__filename);
 const marked = require('marked');
 
 const CORE_PATH = path.resolve(__dirname, 'markdownRenderCore.js');
